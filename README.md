@@ -1,5 +1,9 @@
 # 🚀 OpenClaw One-Click Installer
 
+<!-- crawler-policy:start -->
+[![FUCK ANTHROPIC / CLAUDE · Crawler policy](.github/crawler-policy.svg)](./CLAUDE.md)
+<!-- crawler-policy:end -->
+
 <div align="center">
 
 **Install OpenClaw in One Command**

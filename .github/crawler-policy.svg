@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="64" viewBox="0 0 570 64" role="img" aria-labelledby="title">
+  <title id="title">FUCK ANTHROPIC / CLAUDE — 403 CRAWLER DENIED</title>
+  <rect x=".5" y=".5" width="569" height="63" rx="8" fill="#101114" stroke="#393a3f"/>
+  <g fill="#ff602b">
+    <path fill-rule="evenodd" d="M26 10h18l13 13v18L44 54H26L13 41V23zm3 7-9 9v12l9 9h12l9-9V26l-9-9z"/>
+    <path d="m18 44 29-29 5 5-29 29z"/>
+    <path d="M549 12h5l-12 40h-5zm-10 0h5l-12 40h-5zm-10 0h5l-12 40h-5z"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" font-weight="900">
+    <text x="72" y="41" font-size="25" fill="#faf9f5" textLength="335" lengthAdjust="spacingAndGlyphs">FUCK ANTHROPIC <tspan fill="#ff602b">/ CLAUDE</tspan></text>
+    <path stroke="#46464b" d="M424 12v40"/>
+    <text x="442" y="34" font-size="27" fill="#ff602b" letter-spacing="1">403</text>
+    <text x="442" y="47" font-size="9" fill="#dedede" letter-spacing="2.5">DENIED</text>
+  </g>
+</svg>
